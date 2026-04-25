@@ -1,18 +1,6 @@
-Here is the Markdown code formatted exactly like the template from your image, pre-filled with the 10 sprints and issues we outlined for your Standalone Socket Server project. 
 
-You can copy the entire block below and paste it directly into your GitHub Wiki page. You will just need to update the `[Link]` placeholders with the actual URLs to your GitHub issues once they are generated.
-
-```markdown
-# Final Project Assignment Schedule Page
 
 This page is used for final project related scheduling tasks.
-
-### Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
-
----
-
-### Status Icons
 
 Please use these status icons for the status column:
 
