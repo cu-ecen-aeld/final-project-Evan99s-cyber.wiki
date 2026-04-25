@@ -41,5 +41,4 @@ Please use these status icons for the status column:
 | Sprint 3 | 🔴 | Evan | [Syslog Integration](Link) |
 | Sprint 3 | 🔴 | Evan | [Final Image Generation & Demo Recording](Link) |
 ```
-
-*(Note: I set Issue 1 to "Not started" ❌ and the rest to "Blocked" 🔴 since they depend on the previous steps being completed first, keeping your backlog accurate from day one).*
+<img width="548" height="239" alt="image" src="https://github.com/user-attachments/assets/ba96b0d0-8d80-4efe-a5ed-e70add4f8f53" />
