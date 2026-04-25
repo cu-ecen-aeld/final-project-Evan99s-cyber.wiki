@@ -1,14 +1,17 @@
 
 ---
 
-# Schedule Page and Sprint 1
+# Sprint 1
 
 **Shared Schedule Board:** `[Insert Link to GitHub Projects Board]`
 
 ### Sprint 1 Objectives: The Clean Slate & Buildroot Integration
 Sprint 1 focuses entirely on Phase 1 and Phase 2 of the technical roadmap: isolating the stable C code, verifying the hardware, and configuring the build system to cross-compile the application.
 
+
+
 #### Sprint 1 Issues & Deliverables:
+
 
 **Issue 1: Total Repository Reset & Code Recovery**
 * **Assignee:** Evan
