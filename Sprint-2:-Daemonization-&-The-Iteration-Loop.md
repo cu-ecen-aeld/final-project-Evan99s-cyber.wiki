@@ -1,13 +1,13 @@
 The goal here is to make your C program act like a native Linux service and set up a workflow so you never have to reflash the SD card just to test a code change.
 
-Step 5: SysVinit Script Implementation
-You need to write the shell script that Linux will run during the boot sequence.
+**Step 5: SysVinit Script Implementation**
+* You need to write the shell script that Linux will run during the boot sequence.
 
-Create a file named S99socketserver (the S99 tells Linux to run it at the very end of the boot process).
+* Create a file named S99socketserver (the S99 tells Linux to run it at the very end of the boot process).
 
-Inside the script, define a start() block that uses start-stop-daemon -S -b -x /usr/bin/socketserver. The -b flag is critical—it pushes your C program to the background. If you forget it, your Pi will freeze on the boot screen forever waiting for your infinite while(1) loop to finish.
+* Inside the script, define a start() block that uses start-stop-daemon -S -b -x /usr/bin/socketserver. The -b flag is critical—it pushes your C program to the background. If you forget it, your Pi will freeze on the boot screen forever waiting for your infinite while(1) loop to finish.
 
-Define a stop() block using start-stop-daemon -K -x /usr/bin/socketserver to kill it.
+* Define a stop() block using start-stop-daemon -K -x /usr/bin/socketserver to kill it.
 
 Step 6: Root Filesystem Overlay Setup
 Now you need to tell Buildroot to bake that script into the operating system.
