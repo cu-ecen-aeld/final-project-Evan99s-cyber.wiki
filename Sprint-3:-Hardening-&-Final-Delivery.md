@@ -40,4 +40,4 @@ The goal here is to make the code robust, integrate it with the OS logging syste
 * Flash it to the SD card.
 
 
-Note: Had to simulate communications from the terminal due to hardware issues and not SD card to flash
+Note: Had to simulate communications within the terminal due to hardware issues and not SD card to flash
