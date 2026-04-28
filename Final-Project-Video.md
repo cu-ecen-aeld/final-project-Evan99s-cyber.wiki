@@ -24,7 +24,7 @@ My most difficult challenges when implementing this project were:
 
 **Lessons Learned**
 The most important topics I learned from this project were:
-* **The Necessity of Out-of-Tree Builds:** I learned why `BR2_EXTERNAL` is the industry standard. Keeping project files abstracted from the massive Buildroot source allows for modularity, clean version control (Git), and easy upgradability to future OS releases.
+* **The Necessity of Out-of-Tree Builds:** I learned why `BR2_EXTERNAL` is the industry standard. Keeping project files abstracted from the massive Buildroot source allows for modularity, clean version control, and easy upgradability to future OS releases.
 * **Proper Daemonization:** I learned how to transition a standard C program into a true background appliance using SysVinit and `start-stop-daemon`, including managing process IDs (`.pid` files).
 * **System Logging vs. Standard Output:** I learned that background daemons cannot rely on `printf()`. Integrating `#include <syslog.h>` for proper POSIX system logging is critical for monitoring the health and activity of an embedded device in a production environment.
 
