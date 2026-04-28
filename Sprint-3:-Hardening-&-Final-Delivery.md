@@ -1,3 +1,6 @@
+
+**Shared Schedule Board:** `[Insert Link to GitHub Projects Board]`
+
 The goal here is to make the code robust, integrate it with the OS logging system, and capture the final demo.
 
 **Step 8: Graceful Shutdown (Signal Handling)**
