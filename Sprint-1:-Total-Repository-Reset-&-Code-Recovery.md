@@ -1,7 +1,7 @@
 
 ---
 
-**Shared Schedule Board:** `[[Project & Tasks](https://github.com/users/Evan99s-cyber/projects/2)]`
+**Shared Schedule Board:** [Project & Tasks](https://github.com/users/Evan99s-cyber/projects/2)
 
 ### Sprint 1 Objectives: The Clean Slate & Buildroot Integration
 Sprint 1 focuses entirely on Phase 1 and Phase 2 of the technical roadmap: isolating the stable C code, verifying the hardware, and configuring the build system to cross-compile the application.
