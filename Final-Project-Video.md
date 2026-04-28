@@ -7,7 +7,7 @@
 This page provides an overview of Evan's standalone contribution to the AESD Final Project: the **Standalone Socket Server Appliance**. The project involves a custom-built embedded Linux operating system utilizing Buildroot, designed to autonomously boot, connect to a network, and run a persistent TCP socket server daemon written in C.
 
 **Video Outline**
-See `[TODO: Insert Link to your YouTube/Drive Video here]`
+See --> [Final Demo](https://drive.google.com/file/d/15A65n_xyKRE5egjnXYvsMHAL7WqtGIJL/view?usp=drive_link)
 
 The video demonstrates:
 * A walkthrough of the `BR2_EXTERNAL` tree architecture, detailing how the custom `socketserver` package, configurations, and `rootfs-overlay` are cleanly separated from the Buildroot source code.
