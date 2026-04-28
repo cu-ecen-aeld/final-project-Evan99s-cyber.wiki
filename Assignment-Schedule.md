@@ -4,13 +4,13 @@ This page is used for final project related scheduling tasks.
 
 Please use these status icons for the status column:
 
-❌ Not started (Issue should include DoD)
+❌ Not started 
 
-✅ Complete (Issue should contain detail about implementation, DoD in description should be up to date)
+✅ Complete 
 
-⚠️ In Progress (Issue have up to date DoD, should contain detail about status)
+⚠️ In Progress 
 
-⛔ Blocked (Issue should include DoD and contain link to blocker)
+⛔ Blocked 
 
 ---
 
