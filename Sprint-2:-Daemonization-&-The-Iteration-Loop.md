@@ -1,7 +1,7 @@
 
 ---
 
-**Shared Schedule Board:** `[Insert Link to GitHub Projects Board]`
+**Shared Schedule Board:** [Project & Tasks](https://github.com/users/Evan99s-cyber/projects/2)
 
 The goal here is to make the C program act like a native Linux service and set up a workflow so you never have to reflash the SD card just to test a code change.
 
