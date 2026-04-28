@@ -38,3 +38,6 @@ The goal here is to make the code robust, integrate it with the OS logging syste
 * Run make clean and make one last time to generate the absolute final .img file.
 
 * Flash it to the SD card.
+
+
+Note: Had to simulate communications from the terminal due to hardware issues and not SD card to flash
