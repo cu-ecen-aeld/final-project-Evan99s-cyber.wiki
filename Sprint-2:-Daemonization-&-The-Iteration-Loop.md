@@ -1,3 +1,6 @@
+
+**Shared Schedule Board:** `[Insert Link to GitHub Projects Board]`
+
 The goal here is to make the C program act like a native Linux service and set up a workflow so you never have to reflash the SD card just to test a code change.
 
 **Step 5: SysVinit Script Implementation**
