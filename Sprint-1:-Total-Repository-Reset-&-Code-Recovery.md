@@ -1,8 +1,6 @@
 
 ---
 
-# Sprint 1
-
 **Shared Schedule Board:** `[Insert Link to GitHub Projects Board]`
 
 ### Sprint 1 Objectives: The Clean Slate & Buildroot Integration
