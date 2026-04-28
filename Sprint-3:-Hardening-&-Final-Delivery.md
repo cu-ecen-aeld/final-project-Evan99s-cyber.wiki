@@ -1,7 +1,7 @@
 
 ---
 
-**Shared Schedule Board:** `[Insert Link to GitHub Projects Board]`
+**Shared Schedule Board:** [Project & Tasks](https://github.com/users/Evan99s-cyber/projects/2)
 
 The goal here is to make the code robust, integrate it with the OS logging system, and capture the final demo.
 
